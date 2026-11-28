@@ -3,13 +3,18 @@ import { absoluteUrl } from "@/lib/seo";
 import { query, databaseConfigured } from "@/lib/db";
 export const dynamic = "force-dynamic";
 export default async function sitemap() {
+  const now = new Date();
   const pages = [
-    "/",
-    "/about",
-    "/projects",
-    "/blog",
-    ...data.Projects.filter((p) => p.show).map((p) => `/projects/${p.slug}`),
-  ].map((path) => ({ url: absoluteUrl(path) }));
+    { url: absoluteUrl("/"), lastModified: now, changeFrequency: "monthly", priority: 1 },
+    { url: absoluteUrl("/about"), lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: absoluteUrl("/projects"), lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: absoluteUrl("/blog"), lastModified: now, changeFrequency: "weekly", priority: 0.6 },
+    ...data.Projects.filter((p) => p.show).map((p) => ({
+      url: absoluteUrl(`/projects/${p.slug}`),
+      changeFrequency: "yearly",
+      priority: 0.7,
+    })),
+  ];
   if (databaseConfigured()) {
     const posts = await query(
       "SELECT slug,updated_at FROM blog.published_posts",
@@ -18,6 +23,8 @@ export default async function sitemap() {
       ...posts.map((p) => ({
         url: absoluteUrl(`/blog/${p.slug}`),
         lastModified: p.updated_at,
+        changeFrequency: "monthly",
+        priority: 0.6,
       })),
     );
   }
