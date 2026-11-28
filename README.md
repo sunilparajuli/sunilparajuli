@@ -76,7 +76,7 @@ Proven expertise bridging public health policy with resilient software engineeri
 ## 🎓 Education & Academic Research
 
 - **Master in e-Governance** | *Nepal Open University (NOU)*
-  - **GPA**: **3.76 / 4.0** | European Qualifications Framework (EQF) Level 7
+  - European Qualifications Framework (EQF) Level 7
   - **Thesis (9 Credits)**: *Machine Learning for False Claim Detection in Health Insurance*
   - **Focus**: Digital Public Infrastructure, Health Informatics, e-Governance Architecture, ICT Law & Ethics.
 

@@ -259,7 +259,7 @@ export default function Home() {
             alt="Sunil Parajuli"
             width={400}
             height={400}
-            sizes="(max-width: 750px) 100vw, 400px"
+            sizes="200px"
             priority={false}
           />
           <span className="mono-small">Kathmandu, Nepal</span>

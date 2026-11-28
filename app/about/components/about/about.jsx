@@ -44,7 +44,7 @@ export default function About() {
 					<p className="text-gray-700 dark:text-gray-300 text-base md:text-lg leading-relaxed space-y-4">
 						I am a <span className="font-bold text-black dark:text-white">Solution Architect and Health Informatics Specialist</span> dedicated to engineering mission-critical national health protection systems, Digital Public Goods (DPGs), and interoperability backbones.
 						<br /><br />
-						Holding a <span className="font-semibold text-black dark:text-white">Master in e-Governance (GPA: 3.76/4.0)</span> and a <span className="font-semibold text-black dark:text-white">Bachelor of Computer Engineering from Kathmandu University</span>, my career bridges the gap between public health financing policy and resilient distributed software architecture.
+						Holding a <span className="font-semibold text-black dark:text-white">Master in e-Governance</span> and a <span className="font-semibold text-black dark:text-white">Bachelor of Computer Engineering from Kathmandu University</span>, my career bridges the gap between public health financing policy and resilient distributed software architecture.
 						<br /><br />
 						Currently, I lead architecture at <span className="font-semibold text-black dark:text-white">Tinker Technology</span> and consult as a project expert for <span className="font-semibold text-black dark:text-white">GIZ Germany</span> and the <span className="font-semibold text-black dark:text-white">International Labour Organization (ILO)</span>, overseeing national openIMIS microservice migrations, HL7 FHIR hospital EHR integrations, and AI/OCR claims verification pipelines.
 					</p>

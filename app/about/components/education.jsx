@@ -31,7 +31,6 @@ export default function Education() {
 			institution: "Nepal Open University",
 			degree: "Master in e-Governance",
 			level: "EQF Level 7",
-			gpa: "GPA: 3.76 / 4.0",
 			thesis: "Machine Learning for False Claim Detection in Health Insurance",
 			details: "Research analyzing machine learning classification algorithms (Random Forest, XGBoost, Isolation Forests) to autonomously detect duplicate, inflated, and fraudulent health insurance claim submissions in national health registries.",
 		},
@@ -40,7 +39,6 @@ export default function Education() {
 			institution: "Kathmandu University (KU)",
 			degree: "Bachelor of Computer Engineering",
 			level: "EQF Level 6",
-			gpa: "4-Year Professional Degree",
 			details: "Rigorous engineering curriculum covering distributed systems, data structures and algorithms, database management systems, network engineering, operating systems, and object-oriented software engineering.",
 		},
 		{
@@ -48,7 +46,6 @@ export default function Education() {
 			institution: "GoldenGate International College",
 			degree: "Higher Secondary (+2 Science - Physical Group)",
 			level: "EQF Level 4",
-			gpa: "First Division",
 			details: "Advanced mathematics, physics, and computer science fundamentals forming the core analytical basis for subsequent computer engineering research.",
 		},
 	];
@@ -131,7 +128,7 @@ export default function Education() {
 									<div className="flex items-center justify-between font-mono text-xs text-gray-500 mb-2">
 										<span>{item.period}</span>
 										<span className="bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300 px-2.5 py-0.5 rounded-full font-bold">
-											{item.gpa}
+											{item.level}
 										</span>
 									</div>
 

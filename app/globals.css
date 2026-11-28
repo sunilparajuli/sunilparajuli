@@ -961,9 +961,14 @@ p {
   gap: 96px;
   align-items: start;
 }
+#about.about-grid {
+  grid-template-columns: 200px 1fr;
+  gap: 72px;
+}
 .about-portrait {
   position: sticky;
   top: 110px;
+  width: 200px;
 }
 .about-portrait img {
   width: 100%;
@@ -1405,9 +1410,13 @@ p {
     right: -50%;
     opacity: 0.3;
   }
+  #about.about-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
   .about-portrait {
     position: static;
-    max-width: 420px;
+    width: 140px;
   }
   .footer-grid {
     grid-template-columns: 1fr 1fr;

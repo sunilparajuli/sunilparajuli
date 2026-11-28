@@ -29,7 +29,6 @@ export const profile = {
     { value: "9+", label: "years building public systems" },
     { value: "75%", label: "less manual review with OCR" },
     { value: "5", label: "countries of field engagement" },
-    { value: "3.76", label: "GPA, Master in e-Governance" },
     { value: "GDHF", label: "lead author & speaker, Nairobi 2025" },
   ],
   footprint: [
