@@ -14,7 +14,7 @@ The design reinterprets the Steve portfolio template by Colorlib in React: promi
 
 ## Run and deploy
 
-Use Node.js 22. Run `npm ci`, then `npm run dev`. Run `npm run build` before pushing. Import this repository into Vercel with the Next.js preset; the build command is `npm run build`. The portfolio needs no database; blog/admin routes require the database environment variables documented in `database/README.md`. Contact links open the visitor’s email or phone application. The legacy contact API is unused by the new pages.
+Use Node.js 22. Run `npm ci`, then `npm run dev`. Run `npm run build` before pushing. Import this repository into Vercel with the Next.js preset; the build command is `npm run build`. The portfolio needs no database; blog/admin routes require the database environment variables documented in `database/README.md`. Contact links open the visitor’s email application. The legacy contact API is unused by the new pages.
 
 All content changes are made in the repository and become visible after the connected Vercel deployment succeeds. Blog drafts are edited at `/admin`; portfolio content remains repository-managed.
 

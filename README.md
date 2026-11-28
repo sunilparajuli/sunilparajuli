@@ -1,7 +1,7 @@
 # Sunil Parajuli
 
 > **Solution Architect · Health Informatics & Social Protection Specialist · e-Governance Researcher**  
-> 📍 Kathmandu, Nepal | 📧 [sunilparajuli2002@gmail.com](mailto:sunilparajuli2002@gmail.com) | 📱 (+977) 9849298499
+> 📍 Kathmandu, Nepal | 📧 [sunilparajuli2002@gmail.com](mailto:sunilparajuli2002@gmail.com)
 
 ---
 
@@ -111,7 +111,6 @@ Proven expertise bridging public health policy with resilient software engineeri
 ## 📬 Contact & Connect
 
 - **Email**: [sunilparajuli2002@gmail.com](mailto:sunilparajuli2002@gmail.com)
-- **Phone**: [+977 9849298499](tel:+9779849298499)
 - **Location**: Tenzingchowk, 44600, Kathmandu, Nepal
 - **LinkedIn**: [linkedin.com](https://linkedin.com)
 - **GitHub**: [github.com/sunilparajuli](https://github.com/sunilparajuli)

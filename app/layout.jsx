@@ -1,5 +1,6 @@
 import "./globals.css";
 import Navbar from "@/components/Navbar";
+import { Instrument_Sans, Instrument_Serif, JetBrains_Mono } from "next/font/google";
 import { profile } from "@/data/profile";
 import { config } from "@fortawesome/fontawesome-svg-core";
 import "@fortawesome/fontawesome-svg-core/styles.css";
@@ -10,6 +11,12 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import ClientTopProgressBar from "@/components/ClientTopProgressBar";
 
 import { siteUrl, siteTitle, siteDescription } from "@/lib/seo";
+
+const sans = Instrument_Sans({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
+const serif = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["normal", "italic"], variable: "--font-serif", display: "swap" });
+const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap" });
+
+export const viewport = { themeColor: "#fafaf9" };
 
 const baseUrl = siteUrl;
 export const metadata = {
@@ -53,7 +60,7 @@ const jsonLd = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${sans.variable} ${serif.variable} ${mono.variable}`}>
       <head>
         <script
           type="application/ld+json"

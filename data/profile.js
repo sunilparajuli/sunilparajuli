@@ -4,7 +4,6 @@ export const profile = {
   photo: "/image/sunil-parajuli.jpg",
   title: "Social Security & Social Protection Professional",
   email: "sunilparajuli2002@gmail.com",
-  phone: "+9779849298499",
   location: "Kathmandu, Nepal",
   intro:
     "Connecting social protection policy with practical digital systems. I work across social security, health insurance, and digital public infrastructure to help institutions deliver better services.",
@@ -21,6 +20,28 @@ export const profile = {
       title: "Digital public infrastructure",
       text: "Connecting civil registration, insurance, and service delivery through open standards and interoperable systems.",
     },
+    {
+      title: "Applied AI for protection",
+      text: "OCR-based document verification, automated eligibility checks, and machine learning for false-claim detection.",
+    },
+  ],
+  metrics: [
+    { value: "9+", label: "years building public systems" },
+    { value: "75%", label: "less manual review with OCR" },
+    { value: "5", label: "countries of field engagement" },
+    { value: "3.76", label: "GPA, Master in e-Governance" },
+    { value: "GDHF", label: "lead author & speaker, Nairobi 2025" },
+  ],
+  footprint: [
+    { country: "Nepal", city: "Kathmandu", note: "HIB · SSF · Attorney General" },
+    { country: "Germany", city: "Berlin", note: "GIZ hackathon · Document AI" },
+    { country: "Kenya", city: "Nairobi", note: "Global Digital Health Forum" },
+    { country: "Laos", city: "Vientiane", note: "MoH Lao PDR · AeHIN · WHO" },
+    { country: "Cameroon", city: "Yaoundé", note: "openIMIS developer meet" },
+  ],
+  stack: [
+    "openIMIS", "HL7 FHIR", "openHIM", "openCRVS", "MOSIP", "openG2P", "DHIS2",
+    "Django", "FastAPI", "React", "Next.js", "TypeScript", "PostgreSQL", "Docker", "AWS",
   ],
   experience: [
     {
