@@ -5,6 +5,7 @@ import ParticleField from "@/components/home/ParticleField";
 import RotatingWord from "@/components/home/RotatingWord";
 import Reveal from "@/components/home/Reveal";
 import { profile } from "@/data/profile";
+import { getProjectCards } from "@/lib/projects";
 import { pageMetadata, siteTitle, siteDescription } from "@/lib/seo";
 export const metadata = pageMetadata(siteTitle, siteDescription, "/");
 
@@ -36,6 +37,7 @@ function Eyebrow({ children }) {
 }
 
 export default function Home() {
+  const projects = getProjectCards();
   return (
     <main id="main-content" className="home">
       <Reveal />
@@ -60,8 +62,8 @@ export default function Home() {
               <a className="pill-button large" href="#work">
                 Explore my work <span aria-hidden="true">→</span>
               </a>
-              <a className="pill-button outline large" href="/Sunil_Parajuli_CV.pdf" download>
-                Download CV
+              <a className="pill-button outline large" href="#contact">
+                Let’s talk
               </a>
             </div>
           </div>
@@ -224,7 +226,7 @@ export default function Home() {
               <em>a public purpose.</em>
             </h2>
           </div>
-          <SelectedWork />
+          <SelectedWork projects={projects} />
           <div className="center-link">
             <Link className="pill-button outline large" href="/projects">
               View all projects <span aria-hidden="true">→</span>

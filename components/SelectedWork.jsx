@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
-import data from "@/json/data.json";
+
 const filters = [
   [0, "All work"],
   [3, "Social protection"],
@@ -9,16 +9,15 @@ const filters = [
   [2, "Interoperability"],
   [4, "Enterprise systems"],
 ];
-export default function SelectedWork({ all = false }) {
+
+export default function SelectedWork({ projects = [], all = false }) {
   const [filter, setFilter] = useState(0);
-  const projects = [...data.Projects]
-    .filter((p) => p.show)
-    .sort(
-      (a, b) =>
-        Number(b.slug === "ssf-nepal-automation") -
-        Number(a.slug === "ssf-nepal-automation"),
-    );
-  const shown = projects.filter((p) => !filter || p.category.includes(filter));
+  const sorted = [...projects].sort(
+    (a, b) =>
+      Number(b.slug === "ssf-nepal-automation") -
+      Number(a.slug === "ssf-nepal-automation"),
+  );
+  const shown = sorted.filter((p) => !filter || p.category.includes(filter));
   return (
     <>
       <div className="work-filters" aria-label="Filter projects">

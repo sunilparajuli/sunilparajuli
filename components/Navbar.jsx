@@ -45,9 +45,9 @@ export default function Navbar() {
           ))}
         </div>
         <div className="nav-actions">
-          <a className="nav-quiet" href="/Sunil_Parajuli_CV.pdf" download>
-            CV
-          </a>
+          <Link className="nav-quiet" href="/projects">
+            Projects
+          </Link>
           <a className="pill-button small" href="/#contact">
             Let’s talk
           </a>
@@ -72,9 +72,9 @@ export default function Navbar() {
           ))}
         </div>
         <div className="mobile-actions">
-          <a className="pill-button outline" href="/Sunil_Parajuli_CV.pdf" download onClick={close}>
-            Download CV
-          </a>
+          <Link className="pill-button outline" href="/projects" onClick={close}>
+            View projects
+          </Link>
           <a className="pill-button" href="/#contact" onClick={close}>
             Let’s talk
           </a>

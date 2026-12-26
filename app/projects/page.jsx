@@ -1,5 +1,7 @@
 import SelectedWork from "@/components/SelectedWork";
+import { getProjectCards } from "@/lib/projects";
 export default function Projects() {
+  const projects = getProjectCards();
   return (
     <main id="main-content" className="site-container section-space inner-page">
       <div className="section-heading">
@@ -10,7 +12,7 @@ export default function Projects() {
           interoperability, and public-sector technology.
         </p>
       </div>
-      <SelectedWork all />
+      <SelectedWork projects={projects} all />
     </main>
   );
 }

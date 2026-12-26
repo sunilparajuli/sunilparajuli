@@ -6,7 +6,6 @@ This is a Next.js portfolio with static content, ready for GitHub → Vercel dep
 
 - `data/profile.js`: introduction, expertise, experience, education, and contact details.
 - `json/data.json`: project descriptions, categories, dates, and technologies.
-- `public/Sunil_Parajuli_CV.pdf`: downloadable CV.
 - `app/(root)/page.jsx`: homepage composition.
 - `app/globals.css`: responsive visual design.
 

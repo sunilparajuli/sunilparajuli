@@ -17,12 +17,8 @@ export default function About() {
             <br />
             Implementation experience.
           </h2>
-          <a
-            className="pill-button outline"
-            href="/Sunil_Parajuli_CV.pdf"
-            download
-          >
-            Download full CV ↓
+          <a className="pill-button outline" href="/#contact">
+            Get in touch →
           </a>
         </div>
         <div>

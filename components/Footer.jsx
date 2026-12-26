@@ -58,9 +58,6 @@ export default function Footer() {
             <a href="https://github.com/sunilparajuli" target="_blank" rel="noopener noreferrer">
               GitHub
             </a>
-            <a href="/Sunil_Parajuli_CV.pdf" download>
-              Curriculum vitae
-            </a>
           </div>
           <div>
             <h3>Based in</h3>

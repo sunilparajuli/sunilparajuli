@@ -16,17 +16,21 @@ export default async function sitemap() {
     })),
   ];
   if (databaseConfigured()) {
-    const posts = await query(
-      "SELECT slug,updated_at FROM blog.published_posts",
-    );
-    pages.push(
-      ...posts.map((p) => ({
-        url: absoluteUrl(`/blog/${p.slug}`),
-        lastModified: p.updated_at,
-        changeFrequency: "monthly",
-        priority: 0.6,
-      })),
-    );
+    try {
+      const posts = await query(
+        "SELECT slug,updated_at FROM blog.published_posts",
+      );
+      pages.push(
+        ...posts.map((p) => ({
+          url: absoluteUrl(`/blog/${p.slug}`),
+          lastModified: p.updated_at,
+          changeFrequency: "monthly",
+          priority: 0.6,
+        })),
+      );
+    } catch {
+      console.warn("Sitemap: blog posts could not be loaded.");
+    }
   }
   return pages;
 }
